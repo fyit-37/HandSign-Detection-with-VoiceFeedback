@@ -1,0 +1,160 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="WebApplication1.SiteMaster" %>
+
+ 
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title><%: Page.Title %></title>
+    <link href="Styles/Site.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+<style>
+
+.btn-primary-interactive-scale {
+    transition: transform 0.2s ease-in-out; /* Smooth scaling */
+  }
+
+  .btn-primary-interactive-scale:hover {
+    transform: scale(1.05); /* Increase the scale by 5% on hover */
+  }
+  /* Body Base Style */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', sans-serif;
+    animation: fadeInBody 0.6s ease-in-out;
+}
+
+/* Navbar Styling */
+.navbar {
+    transition: background-color 0.4s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.75rem;
+    font-weight: 600;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+    color: #ffe082;
+}
+
+.navbar-nav .nav-link {
+    color: #fff;
+    margin-right: 15px;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffecb3;
+    transform: translateY(-2px);
+}
+
+/* Button Enhancement */
+.navbar .btn {
+    background-color: #ffffff;
+    color: #007bff;
+    font-weight: 600;
+    margin-left: 10px;
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.navbar .btn:hover {
+    background-color: #e3f2fd;
+    color: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Footer Styling */
+footer {
+    background-color: #212529;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.95rem;
+    animation: fadeInUp 1s ease;
+}
+
+footer p {
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+/* Entrance Animations */
+@keyframes fadeInBody {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Tweaks */
+@media (max-width: 767px) {
+    .navbar-nav .nav-link {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    .navbar .btn {
+        margin-top: 10px;
+        width: 100%;
+    }
+}
+
+
+</style>
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <a class="navbar-brand" href="https://localhost:44389/HandSignDetection">Hand Sign Detection</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+ <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+  <div class="navbar-nav ms-auto">
+    <a class="nav-item nav-link active" href="https://localhost:44389/">Home </a>
+    <a class="nav-item nav-link" href="https://localhost:44389/HandSignDetection">Detection</a>
+    <a class="nav-item nav-link" href="https://localhost:44389/About">About us</a>
+     <button class="btn btn-primary" type="button" onclick="location.href='https://localhost:44389/Login'">Login/Register</button>
+  </div>
+</div>
+
+</nav>
+   <form runat="server">
+       <main>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+        <footer class="bg-dark text-white text-center py-4 shadow-sm">
+    <div class="container">
+        <p> ✋ Hand Sign Detection App | All Rights Reserved</p>
+    </div>
+</footer>
+
+    </form>
+</body>
+</html>

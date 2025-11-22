@@ -1,0 +1,166 @@
+﻿/* Basic Reset */
+body, h1, h2, h3, p, ul, li {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4; /* Example background color */
+    color: #333;
+    display: flex; /* Enable flexbox for the body */
+    flex-direction: column; /* Stack header, main, and footer */
+    min-height: 100vh; /* Ensure the body takes at least the full viewport height */
+    margin: 0; /* Remove default body margin */
+    text-align: center; /* Default text alignment for the body */
+}
+
+
+
+main {
+    padding: 20px 0;
+    flex-grow: 1; /* Allow main to take up remaining vertical space */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center content horizontally within main */
+}
+
+.hero {
+    position: relative;
+    margin-bottom: 30px;
+    text-align: center; /* Center content within hero */
+    max-width: 960px; /* Optional: Limit width */
+    width: 100%;
+}
+
+.full-width-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px; /* Add some space below the image */
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    width: 80%; /* Adjust width of the text overlay */
+}
+
+    .hero-text h2 {
+        margin-bottom: 10px;
+    }
+
+.content {
+    margin-bottom: 30px;
+    text-align: center; /* Center content within content section */
+    max-width: 960px; /* Optional: Limit width */
+    width: 100%;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center; /* Center the columns horizontally */
+}
+
+.col {
+    flex: 1;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    min-width: 300px; /* Ensure columns don't collapse too much */
+}
+
+.thumbnail {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 3px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 1em 0;
+    text-align: center; /* Center text in footer */
+}
+
+    footer .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    footer nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center; /* Center navigation items */
+        padding: 0;
+        margin: 0;
+    }
+
+        footer nav ul li {
+            margin: 0 10px;
+        }
+
+            footer nav ul li a {
+                color: #fff;
+                text-decoration: none;
+            }
+
+.about-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center; /* Center text in about content */
+    max-width: 960px; /* Optional: Limit width */
+    width: 100%;
+}
+
+    .about-content h2 {
+        margin-bottom: 15px;
+    }
+
+    .about-content p {
+        line-height: 1.8;
+        margin-bottom: 10px;
+        text-align: left; /* Align paragraphs to the left for better readability */
+    }
+
+/* Style for the changing image */
+#ChangingImage {
+    max-width: 400px; /* Adjust as needed */
+    height: auto;
+    display: block;
+    margin: auto; /* Center the image */
+    border-radius: 5px; /* Optional: Add rounded corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Optional: Add shadow */
+}
+
